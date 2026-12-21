@@ -1,0 +1,30 @@
+# Countries on the world map, in the order they light up.
+# Name as in the map (data-country="..."); "= Label" changes the name shown.
+Algeria
+Azerbaijan
+Brazil
+Cameroon
+Canada
+China
+Denmark
+Egypt
+France
+Germany
+Greece
+Hungary
+India
+Italy
+Iran
+Kazakhstan
+Mexico
+Morocco
+Netherlands
+Pakistan
+Russian Federation = Russia
+Singapore
+Spain
+Switzerland
+Tunisia
+United Kingdom = UK
+Ukraine
+United States = USA

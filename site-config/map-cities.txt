@@ -1,0 +1,32 @@
+# Optional first line: the origin of the lines (default Trieste: 570, 480)
+origin = Trieste: 570, 480
+# One city per line, "Name: x, y" in pixel coordinates of europe.svg (1000 x 684)
+origin = Trieste: 570, 480
+Ancona: 570, 515
+Bologna: 545, 493
+Brescia: 532, 485
+Lucca: 538, 510
+Milan: 520, 485
+Palermo: 570, 598
+Pisa: 540, 512
+Turin: 500, 492
+Vicenza: 540, 480
+Athens: 705, 600
+Barcelona: 423, 547
+Berlin: 550, 380
+Bochum: 492, 392
+Bordeaux: 395, 485
+Cambridge: 392, 377
+Copenhagen: 540, 330
+Dublin: 325, 365
+Eindhoven: 468, 387
+Frankfurt: 505, 405
+Lausanne: 485, 465
+Leiden: 463, 382
+London: 392, 385
+Moscow: 845, 300
+Potsdam: 545, 385
+Stuttgart: 515, 430
+Toulouse: 410, 515
+Wien: 640, 435
+Zurich: 500, 455
