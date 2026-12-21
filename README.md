@@ -18,6 +18,8 @@ site-config/
 ├── rozza-maps.py           builds the two map blocks (Internationality); runs on your computer only
 ├── map-countries.txt       countries of the world map
 ├── map-cities.txt          cities of the map of Europe
+├── map-incoming.html       world map block, as published (built by rozza-maps.py)
+├── map-outflow.html        map of Europe block, as published (built by rozza-maps.py)
 └── maps/                   world.svg, europe.svg, countries.txt (map sources)
 README.md
 ```
@@ -182,6 +184,8 @@ map sources and a list. Do not edit the block by hand: regenerate it.
    ```
    Fix any *country not found* reported by the script.
 3. Open the `.html` file, copy everything, and replace the whole content of the Custom HTML block.
+4. Commit the lists and the two `.html` files together, so the repository always holds the blocks
+   that are on the site.
 
 City coordinates: open `europe.svg` in a vector editor (e.g. Inkscape) and read the pointer
 position.
