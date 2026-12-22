@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-rozza-maps.py - builds the "Custom HTML" blocks of the two maps of the
+build-maps.py - builds the "Custom HTML" blocks of the two maps of the
 Rozza Group website (Internationality page).
 
 Runs on YOUR computer only: nothing of this goes on the site.
@@ -8,8 +8,9 @@ Python 3.8+, no extra packages.
 
 USAGE (macOS / Linux: python3; Windows: py)
 
-  python3 rozza-maps.py incoming world.svg  map-countries.txt map-incoming.html
-  python3 rozza-maps.py outflow  europe.svg map-cities.txt    map-outflow.html
+  (from the folder tools/maps/)
+  python3 build-maps.py incoming sources/world.svg  map-countries.txt ../../html/map-incoming.html
+  python3 build-maps.py outflow  sources/europe.svg map-cities.txt    ../../html/map-outflow.html
 
 The last argument is the file to write (UTF-8). Without it the result
 goes to the screen.
@@ -57,7 +58,7 @@ LIST_LABEL = {
 
 
 def fail(message):
-    sys.exit("rozza-maps: " + message)
+    sys.exit("build-maps: " + message)
 
 
 def read_lines(path):
@@ -160,8 +161,8 @@ def incoming(svg, lines):
             r'<[\w:-]+[^>]*\sdata-country="(?:%s)"[^>]*>'
             % "|".join(re.escape(s) for s in spellings))
         if not pattern.search(svg):
-            print('rozza-maps: country not found in the map: "%s" '
-                  "(see maps/countries.txt)" % name, file=sys.stderr)
+            print('build-maps: country not found in the map: "%s" '
+                  "(see sources/countries.txt)" % name, file=sys.stderr)
             continue
         n += 1
         svg = pattern.sub(lambda m, k=n: add_attributes(m.group(0), k), svg)
@@ -189,7 +190,7 @@ def outflow(svg, lines):
         if city:
             cities.append(city)
         else:
-            print('rozza-maps: line skipped, not "Name: x, y": "%s"' % line,
+            print('build-maps: line skipped, not "Name: x, y": "%s"' % line,
                   file=sys.stderr)
 
     paths, dots = [], []
@@ -223,7 +224,7 @@ def main():
     if len(sys.argv) == 5:
         with open(sys.argv[4], "w", encoding="utf-8", newline="\n") as f:
             f.write(result)
-        print("rozza-maps: written " + sys.argv[4], file=sys.stderr)
+        print("build-maps: written " + sys.argv[4], file=sys.stderr)
     else:
         sys.stdout.write(result)
 
