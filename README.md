@@ -1,6 +1,6 @@
 # Rozza Group website
 
-Design and templates of the [Rozza Group]([url](https://people.sissa.it/~grozza/)) website (SISSA mathLab): Additional CSS and static HTML blocks. Sister repository: [mathlab-website](https://github.com/lmingott-lgtm/mathlab-website).
+Design and templates of the [Rozza Group](https://people.sissa.it/~grozza/) website (SISSA mathLab): Additional CSS and static HTML blocks. Sister repository: [mathlab-website](https://github.com/lmingott-lgtm/mathlab-website).
 
 The site runs on WordPress **without custom code**: no child theme, no custom plugins, no JavaScript of our own. It uses only:
 
