@@ -1,6 +1,6 @@
-# Optional first line: the origin of the lines (default Trieste: 570, 480)
-origin = Trieste: 570, 480
-# One city per line, "Name: x, y" in pixel coordinates of europe.svg (1000 x 684)
+# Cities on the map of Europe, in the order they appear.
+# "Name: x, y" in pixel coordinates of europe.svg (1000 x 684).
+# The "origin" line is the starting point of all the lines.
 origin = Trieste: 570, 480
 Ancona: 570, 515
 Bologna: 545, 493
