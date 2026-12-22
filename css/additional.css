@@ -2895,7 +2895,7 @@ body :is(.rg-carousel__track,
      <i class="dN"></i> per
      person (N = the category,
      1 to 6), see
-     dot-chart.html
+     html/dot-chart.html
      List the legend, one item
      per category, in the same
      order: [link] Senior
@@ -3135,8 +3135,8 @@ body :is(.rg-carousel__track,
    23. WIDGET: MAPS
        (Internationality page)
    Custom HTML blocks made by
-   rozza-maps.py (on your
-   computer):
+   tools/maps/build-maps.py
+   (on your computer):
    figure.rg-map
      .rg-map--incoming or
      .rg-map--outflow
