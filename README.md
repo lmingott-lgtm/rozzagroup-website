@@ -11,7 +11,9 @@ The site runs on WordPress **without custom code**: no child theme, no custom pl
 | Native blocks | Page editor |
 | Static HTML blocks (dot chart, maps) | Page editor, *Custom HTML* block |
 
-Requires WordPress 7.0 or later (for *Appearance › Fonts*), GeneratePress 3.x and a user allowed to save SVG in *Custom HTML* blocks (`unfiltered_html` capability).
+Built and tested with WordPress 7.2 and GeneratePress 3.3.0.
+
+Needs WordPress 7.0 or later (for *Appearance › Fonts*) and a user allowed to save SVG in *Custom HTML* blocks (`unfiltered_html` capability).
 
 > **No pages here, only design and templates.** The texts live on the site; only the dot chart and the two maps are kept here as published. The files here are the master copies: change them here first, then copy the result to the site. Nothing is synced automatically.
 
