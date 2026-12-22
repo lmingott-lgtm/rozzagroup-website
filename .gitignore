@@ -1,0 +1,18 @@
+# Full-site exports and backups may contain personal data
+backup/
+*.xml
+*.sql
+*.zip
+
+# Font files: check the license before sharing them
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Python cache
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
